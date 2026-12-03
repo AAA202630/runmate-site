@@ -917,3 +917,6 @@ h1, h2, h3, h4, .h-sub, .tagline, .q-opts, .faq summary, .line-menu li, .t-body 
 .opt-meta .opt-no { display: inline-block; padding: 2px 14px; border-radius: 99px; background: var(--navy); color: #fff; font-weight: 800; font-size: 15px; letter-spacing: .1em; }
 .opt-meta p { margin: 0; color: var(--ink); font-size: 15px; font-weight: 600; line-height: 1.7; }
 .opt-meta p span { color: var(--muted); font-weight: 400; }
+
+/* 下書きの確認の印（公開前に消す） */
+mark.todo { background: #fff3b0; color: var(--ink); padding: 0 .3em; border-radius: 4px; font-size: .9em; }
