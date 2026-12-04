@@ -798,6 +798,14 @@ h1, h2, h3, h4, .h-sub, .tagline, .q-opts, .faq summary, .line-menu li, .t-body 
 .policy li::marker { color: var(--sky); }
 .policy li { margin: 6px 0; }
 .policy .info { margin: 14px 0; }
+.policy h3 { color: var(--navy); font-size: 1.05rem; font-weight: 700; margin: 28px 0 8px; }
+.policy ol { margin: 10px 0 0; padding-left: 1.5em; list-style: decimal; }
+.policy ol ul { margin-top: 4px; }
+.policy .terms-table th[scope="col"] { white-space: nowrap; }
+.policy .terms-table { table-layout: auto; }
+.policy .terms-table tr > :first-child { width: 10em; }
+.policy .terms-table tr > :nth-child(2) { width: 8em; white-space: nowrap; }
+.policy .terms-table td:last-child { min-width: 14em; }
 .policy-date { margin-top: 48px; text-align: right; color: var(--muted); font-size: 14px; }
 
 /* ===== 通常動画の見本・2026-12-03c ===== */
