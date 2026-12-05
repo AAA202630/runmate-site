@@ -928,3 +928,23 @@ h1, h2, h3, h4, .h-sub, .tagline, .q-opts, .faq summary, .line-menu li, .t-body 
 
 /* 下書きの確認の印（公開前に消す） */
 mark.todo { background: #fff3b0; color: var(--ink); padding: 0 .3em; border-radius: 4px; font-size: .9em; }
+
+/* ---------- 見本の動画（話すだけプランのショート） ---------- */
+.sample { margin: 0; display: flex; flex-direction: column; align-items: center; }
+.sample-phone { position: relative; width: min(300px, 78vw); aspect-ratio: 9 / 16; border-radius: 30px; background: var(--navy); padding: 8px; box-shadow: var(--shadow-lg); }
+.sample-video { display: block; width: 100%; height: 100%; object-fit: cover; border-radius: 23px; background: #0b1726; }
+.sample-sound { position: absolute; left: 50%; bottom: 22px; transform: translateX(-50%); display: inline-flex; align-items: center; gap: 8px; padding: 10px 16px; border: 0; border-radius: 999px; background: rgba(255,255,255,.94); color: var(--navy); font: 700 13px/1 var(--sans); letter-spacing: .04em; white-space: nowrap; cursor: pointer; box-shadow: 0 6px 18px -6px rgba(0,0,0,.45); }
+.sample-sound svg { width: 18px; height: 18px; }
+.sample-sound:hover { background: #fff; }
+.sample-sound[hidden] { display: none; }
+.sample .viz-note { text-align: center; }
+.sample-block { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: clamp(32px, 6vw, 80px); align-items: center; padding: clamp(28px, 4vw, 48px); background: #fff; border-radius: 20px; box-shadow: var(--shadow-lg); }
+.sample-text .eyebrow { margin-bottom: 14px; }
+.sample-text > p { margin-top: 12px; color: var(--muted); }
+.sample-steps { list-style: none; margin: 22px 0 18px; padding: 0; display: grid; gap: 12px; counter-reset: s; }
+.sample-steps li { position: relative; padding: 14px 16px 14px 56px; background: var(--bg); border-radius: 12px; counter-increment: s; }
+.sample-steps li::before { content: counter(s); position: absolute; left: 16px; top: 50%; transform: translateY(-50%); width: 28px; height: 28px; border-radius: 50%; background: var(--sky); color: var(--navy); font: 700 14px/28px var(--sans); text-align: center; }
+.sample-steps b { display: block; color: var(--navy); font-size: 15px; }
+.sample-steps span { display: block; font-size: 13px; color: var(--muted); margin-top: 2px; }
+@media (max-width: 899px) { .sample-block { grid-template-columns: 1fr; justify-items: center; } .sample-text { width: 100%; } }
+@media (max-width: 599px) { .sample-phone { width: min(250px, 66vw); border-radius: 26px; padding: 7px; } .sample-video { border-radius: 20px; } .sample-sound { bottom: 16px; padding: 9px 14px; font-size: 12px; } }

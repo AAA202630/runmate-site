@@ -87,3 +87,25 @@
     });
   }
 })();
+
+/* 見本の動画：画面に入ったら音なしで流し、ボタンで音を出して最初から見る */
+(function () {
+  var vids = document.querySelectorAll('.sample-video');
+  if (!vids.length) return;
+  var still = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  vids.forEach(function (v) {
+    var btn = v.parentNode.querySelector('.sample-sound');
+    if ('IntersectionObserver' in window && !still) {
+      new IntersectionObserver(function (es) {
+        es.forEach(function (e) {
+          if (e.isIntersecting && e.intersectionRatio > .5) { if (v.muted) v.play().catch(function () {}); }
+          else if (!v.paused) v.pause();
+        });
+      }, { threshold: [0, .5, 1] }).observe(v);
+    }
+    if (btn) btn.addEventListener('click', function () {
+      v.muted = false; v.loop = false; v.currentTime = 0; v.controls = true; btn.hidden = true;
+      v.play().catch(function () {});
+    });
+  });
+})();
