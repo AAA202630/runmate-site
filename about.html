@@ -18,6 +18,39 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;800&amp;family=Shippori+Mincho:wght@500;600;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/style.css?v=20261204e">
+<!-- Google tag (GA4) RunMate -->
+<script>
+(function(){
+  var ID = "G-WE4RM1PKCX", PLACEHOLDER = "G-XXXXXXXXXX";
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = function(){ dataLayer.push(arguments); };
+  if (!/^G-[A-Z0-9]+$/.test(ID) || ID === PLACEHOLDER) return; // 番号が届くまでは送らない
+  var s = document.createElement("script");
+  s.async = true; s.src = "https://www.googletagmanager.com/gtag/js?id=" + ID;
+  document.head.appendChild(s);
+  gtag("js", new Date());
+  gtag("config", ID);
+  // ボタンが押された時の記録（LINE・メール・無料相談のページ）
+  document.addEventListener("click", function(e){
+    var a = e.target.closest && e.target.closest("a[href]");
+    if (!a) return;
+    var href = a.getAttribute("href") || "", name = null;
+    if (/^https?:\/\/(line\.me|lin\.ee)\//.test(href)) name = "line_click";
+    else if (/^mailto:/.test(href)) name = "mail_click";
+    else if (/(^|\/)contact\.html(#|$)/.test(href)) name = "consult_page_click";
+    if (!name) return;
+    var c = a.cloneNode(true);
+    Array.prototype.forEach.call(c.querySelectorAll(".sr-only"), function(x){ x.remove(); });
+    var place = a.closest("header") ? "header" : a.closest("footer") ? "footer" :
+      a.closest("[data-drawer], .drawer, nav") ? "menu" : ((a.closest("section[id], [id]") || {}).id || "body");
+    gtag("event", name, {
+      link_text: (c.textContent || "").replace(/\s+/g, " ").trim().slice(0, 100),
+      link_url: href.slice(0, 200),
+      button_place: place
+    });
+  }, true);
+})();
+</script>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">

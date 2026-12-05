@@ -18,6 +18,39 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;800&amp;family=Shippori+Mincho:wght@500;600;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/style.css?v=20261204e">
+<!-- Google tag (GA4) RunMate -->
+<script>
+(function(){
+  var ID = "G-WE4RM1PKCX", PLACEHOLDER = "G-XXXXXXXXXX";
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = function(){ dataLayer.push(arguments); };
+  if (!/^G-[A-Z0-9]+$/.test(ID) || ID === PLACEHOLDER) return; // 番号が届くまでは送らない
+  var s = document.createElement("script");
+  s.async = true; s.src = "https://www.googletagmanager.com/gtag/js?id=" + ID;
+  document.head.appendChild(s);
+  gtag("js", new Date());
+  gtag("config", ID);
+  // ボタンが押された時の記録（LINE・メール・無料相談のページ）
+  document.addEventListener("click", function(e){
+    var a = e.target.closest && e.target.closest("a[href]");
+    if (!a) return;
+    var href = a.getAttribute("href") || "", name = null;
+    if (/^https?:\/\/(line\.me|lin\.ee)\//.test(href)) name = "line_click";
+    else if (/^mailto:/.test(href)) name = "mail_click";
+    else if (/(^|\/)contact\.html(#|$)/.test(href)) name = "consult_page_click";
+    if (!name) return;
+    var c = a.cloneNode(true);
+    Array.prototype.forEach.call(c.querySelectorAll(".sr-only"), function(x){ x.remove(); });
+    var place = a.closest("header") ? "header" : a.closest("footer") ? "footer" :
+      a.closest("[data-drawer], .drawer, nav") ? "menu" : ((a.closest("section[id], [id]") || {}).id || "body");
+    gtag("event", name, {
+      link_text: (c.textContent || "").replace(/\s+/g, " ").trim().slice(0, 100),
+      link_url: href.slice(0, 200),
+      button_place: place
+    });
+  }, true);
+})();
+</script>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -106,6 +139,7 @@
         <tr><th scope="row">会員サイト</th><td>Supabase（データベースとログイン）、Netlify（サイトの公開）</td></tr>
         <tr><th scope="row">カードのお支払い</th><td>Stripe（ストライプジャパン株式会社）</td></tr>
         <tr><th scope="row">資料・データの保管</th><td>Google Workspace など</td></tr>
+        <tr><th scope="row">アクセス解析</th><td>Googleアナリティクス（Google LLC）</td></tr>
         <tr><th scope="row">オンラインの相談</th><td>オンライン会議のサービス（ご予約の時にご案内します）</td></tr>
       </table>
     </div>
@@ -121,6 +155,13 @@
 
     <h2>6. クッキー（Cookie）など</h2>
     <p>会員サイトでは、ログインした状態を保つためにクッキーを使います。ブラウザの設定でクッキーを止めると、ログインできなくなることがあります。</p>
+    <p>ホームページでは、どのページがどれくらい見られているか、どのボタンが押されたかを知るために、Google LLC の「Googleアナリティクス」を使っています。Googleアナリティクスは、クッキーを使って、見たページ、見た時間、使っている端末やブラウザの種類、おおよその地域、押したボタンなどの情報を集めます。この情報には、お名前やメールアドレスなど、個人が分かる情報は入りません。集めた情報は、Googleの決まりにしたがって、Googleが管理します。</p>
+    <p>Googleがどのように情報を扱うかは、次のページをご覧ください。</p>
+    <ul>
+      <li><a href="https://policies.google.com/technologies/partner-sites?hl=ja" target="_blank" rel="noopener">Google のサービスを使うサイトやアプリから収集した情報の Google による使用</a></li>
+      <li><a href="https://marketingplatform.google.com/about/analytics/terms/jp/" target="_blank" rel="noopener">Googleアナリティクス利用規約</a></li>
+    </ul>
+    <p>記録されたくない時は、ブラウザの設定でクッキーを止めるか、Googleが用意している「<a href="https://tools.google.com/dlpage/gaoptout?hl=ja" target="_blank" rel="noopener">Googleアナリティクス オプトアウト アドオン</a>」を入れると、Googleアナリティクスに情報が送られなくなります。</p>
 
     <h2>7. 見たい・直したい・消したい時</h2>
     <p>RunMateがお預かりしているご自身の情報について、見せてほしい・直してほしい・使うのをやめてほしい・消してほしい、というご希望は、ご本人であることを確かめたうえで、法律にしたがって遅滞なく対応します。公式LINEか、メール（runmate.biz@gmail.com）でご連絡ください。</p>
@@ -136,7 +177,7 @@
     <h2>9. このページの変更</h2>
     <p>法律の改正やサービスの変更にあわせて、このページを変えることがあります。大きく変える時は、このページや公式LINEでお知らせします。</p>
 
-    <p class="policy-date">2026年12月3日 制定／2026年12月4日 改定</p>
+    <p class="policy-date">2026年12月3日 制定／2026年12月4日 改定／2026年12月5日 改定</p>
   </div>
 </section>
 </main>
