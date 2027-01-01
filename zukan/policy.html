@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>根拠の見方・編集方針｜発信事例図鑑</title><meta name="description" content="発信事例図鑑が、成果の数字の出どころをどう分け、事実と編集部の考えをどう区別しているかを説明します。"><link rel="canonical" href="https://runmate.jp/zukan/policy.html"><meta property="og:url" content="https://runmate.jp/zukan/policy.html">
+<meta name="theme-color" content="#112842"><meta property="og:type" content="website"><meta property="og:site_name" content="発信事例図鑑">
+<meta property="og:title" content="根拠の見方・編集方針｜発信事例図鑑"><meta property="og:description" content="発信事例図鑑が、成果の数字の出どころをどう分け、事実と編集部の考えをどう区別しているかを説明します。">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&amp;family=Shippori+Mincho:wght@500;600;700&amp;display=swap">
+<link rel="stylesheet" href="assets/style.css"><!-- Google tag (GA4) RunMate -->
+<script>
+(function(){
+  var ID = "G-WE4RM1PKCX", PLACEHOLDER = "G-XXXXXXXXXX";
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = function(){ dataLayer.push(arguments); };
+  if (!/^G-[A-Z0-9]+$/.test(ID) || ID === PLACEHOLDER) return; // 番号が届くまでは送らない
+  var s = document.createElement("script");
+  s.async = true; s.src = "https://www.googletagmanager.com/gtag/js?id=" + ID;
+  document.head.appendChild(s);
+  gtag("js", new Date());
+  gtag("config", ID);
+  // ボタンが押された時の記録（LINE・メール・無料相談のページ）
+  document.addEventListener("click", function(e){
+    var a = e.target.closest && e.target.closest("a[href]");
+    if (!a) return;
+    var href = a.getAttribute("href") || "", name = null;
+    if (/^https?:\/\/(line\.me|lin\.ee)\//.test(href)) name = "line_click";
+    else if (/^mailto:/.test(href)) name = "mail_click";
+    else if (/(^|\/)contact\.html(#|$)/.test(href)) name = "consult_page_click";
+    if (!name) return;
+    var c = a.cloneNode(true);
+    Array.prototype.forEach.call(c.querySelectorAll(".sr-only"), function(x){ x.remove(); });
+    var place = a.closest("header") ? "header" : a.closest("footer") ? "footer" :
+      a.closest("[data-drawer], .drawer, nav") ? "menu" : ((a.closest("section[id], [id]") || {}).id || "body");
+    gtag("event", name, {
+      link_text: (c.textContent || "").replace(/\s+/g, " ").trim().slice(0, 100),
+      link_url: href.slice(0, 200),
+      button_place: place
+    });
+  }, true);
+})();
+</script>
+</head>
+<body class=""><a class="skip" href="#main">本文へ進む</a>
+<header class="top"><div class="wrap top-in"><a class="brand" href="index.html"><svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><path class="a" d="M3.5 3.5h33v33h-33z"/><path class="a" d="M8 31.5h24"/><path class="b" d="M15 9.5 28 17.5 15 25.5z"/></svg><span class="b-name">発信事例図鑑<small>小さな会社のYouTube活用事例集</small></span></a>
+<nav class="gnav" aria-label="メニュー"><a href="cases.html">事例をさがす</a><a href="index.html#industry">業種から</a><a href="index.html#purpose">悩みから</a><a href="match.html">かんたん診断</a></nav>
+<details class="menu"><summary aria-label="メニュー"><span></span><span></span></summary><nav aria-label="メニュー（スマホ）"><a href="cases.html">事例をさがす</a><a href="index.html#industry">業種から</a><a href="index.html#purpose">悩みから</a><a href="match.html">かんたん診断</a><a href="stumbles.html">つまずいた話</a><a href="undiscovered.html">未発見の業種</a><a href="policy.html">根拠の見方</a><a href="about.html">運営と掲載について</a></nav></details></div></header>
+<main id="main"><div class="wrap doc"><nav class="crumbs" aria-label="現在の場所"><ol><li><a href="index.html">トップ</a></li><li aria-current="page">根拠の見方・編集方針</li></ol></nav><h1>根拠の見方と、編集方針</h1><p class="shelf-lead">「成功事例」は、良い所だけを集めると簡単に作れてしまいます。判断の材料として使ってもらえるように、次のことを守っています。</p>
+<section><h2>根拠は3種類に分ける</h2><dl class="evs"><div><dt><span class="ev ev-press">根拠：取材</span></dt><dd>報道機関や公的機関などが取材・紹介した記事がもとです。第三者が話を聞いていますが、数字は会社の話のままのことが多く、監査された結果ではありません。</dd></div><div><dt><span class="ev ev-self">根拠：本人</span></dt><dd>会社やお店が、自分で発表した内容がもとです。細かい事情まで分かる一方で、良い面が強く出ていることがあります。</dd></div><div><dt><span class="ev ev-support">根拠：支援</span></dt><dd>動画づくりを手伝った会社や人の発表がもとです。支援の成果として紹介されるため、いちばん注意して読む必要があります。</dd></div></dl></section>
+<section><h2>事実と考えを混ぜない</h2><p>「公表されていること」には、出典に書かれていることだけを載せます。編集部の見方は「編集部の考え」の欄に分け、背景の色も変えています。「自分の会社でやるなら」は編集部の提案で、紹介した会社がそうしているという意味ではありません。</p></section>
+<section><h2>分かっていないことを書く</h2><p>動画だけの成果と言えるのか。件数は公表されているのか。すべての事例に「分かっていないこと」の欄を作っています。</p></section>
+<section><h2>数字は、いつの物かを添える</h2><p>登録者の数は確認した日を、記事の数字は記事が出た時期を出典の欄に書いています。古い数字には、その時点の話だと分かるように書きます。</p></section>
+<section><h2>広告は、広告と分かるようにする</h2><p>RunMateからのお知らせには「お知らせ」と書いています。今後、費用をいただく記事を載せる場合は「PR」と表示し、この図鑑の事例とは分けます。お金で根拠の種類や書き方を変えることはしません。</p></section>
+<section><h2>写真について</h2><p>写真は、業種の雰囲気を伝えるためのイメージです。紹介している会社やお店を写したものではありません。記事の写真は、無料で使える写真（Pexels）です。トップの表紙の写真は、編集部が作ったイメージです。</p></section>
+<section><h2>AIの使い方</h2><p>下書きや整理にAIを使っています。載せる前に、出典のページと照らし合わせています。</p></section></div></main>
+<footer class="foot"><div class="wrap foot-in"><div><a class="brand" href="index.html"><svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><path class="a" d="M3.5 3.5h33v33h-33z"/><path class="a" d="M8 31.5h24"/><path class="b" d="M15 9.5 28 17.5 15 25.5z"/></svg><span class="b-name">発信事例図鑑<small>小さな会社のYouTube活用事例集</small></span></a><p>小さな会社の発信を、仕事につながったかで読む事例集です。公開されている情報をもとに、編集部がまとめています。</p></div>
+<nav aria-label="フッター"><a href="match.html">かんたん診断</a><a href="cases.html">事例をさがす</a><a href="stumbles.html">つまずいた話</a><a href="undiscovered.html">未発見の業種</a><a href="policy.html">根拠の見方・編集方針</a><a href="about.html">運営と掲載について</a><a href="https://runmate.jp/" target="_blank" rel="noopener">運営：RunMate</a></nav></div>
+<p class="wrap legal">掲載している会社やお店は、RunMateの支援先ではありません。掲載は提携や推薦を示すものではなく、同じ結果をお約束するものでもありません。</p></footer>
+</body></html>

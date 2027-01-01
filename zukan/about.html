@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>運営と掲載について｜発信事例図鑑</title><meta name="description" content="発信事例図鑑の運営者、事例の募集、内容の訂正と掲載の取りやめについて。"><link rel="canonical" href="https://runmate.jp/zukan/about.html"><meta property="og:url" content="https://runmate.jp/zukan/about.html">
+<meta name="theme-color" content="#112842"><meta property="og:type" content="website"><meta property="og:site_name" content="発信事例図鑑">
+<meta property="og:title" content="運営と掲載について｜発信事例図鑑"><meta property="og:description" content="発信事例図鑑の運営者、事例の募集、内容の訂正と掲載の取りやめについて。">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&amp;family=Shippori+Mincho:wght@500;600;700&amp;display=swap">
+<link rel="stylesheet" href="assets/style.css"><!-- Google tag (GA4) RunMate -->
+<script>
+(function(){
+  var ID = "G-WE4RM1PKCX", PLACEHOLDER = "G-XXXXXXXXXX";
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = function(){ dataLayer.push(arguments); };
+  if (!/^G-[A-Z0-9]+$/.test(ID) || ID === PLACEHOLDER) return; // 番号が届くまでは送らない
+  var s = document.createElement("script");
+  s.async = true; s.src = "https://www.googletagmanager.com/gtag/js?id=" + ID;
+  document.head.appendChild(s);
+  gtag("js", new Date());
+  gtag("config", ID);
+  // ボタンが押された時の記録（LINE・メール・無料相談のページ）
+  document.addEventListener("click", function(e){
+    var a = e.target.closest && e.target.closest("a[href]");
+    if (!a) return;
+    var href = a.getAttribute("href") || "", name = null;
+    if (/^https?:\/\/(line\.me|lin\.ee)\//.test(href)) name = "line_click";
+    else if (/^mailto:/.test(href)) name = "mail_click";
+    else if (/(^|\/)contact\.html(#|$)/.test(href)) name = "consult_page_click";
+    if (!name) return;
+    var c = a.cloneNode(true);
+    Array.prototype.forEach.call(c.querySelectorAll(".sr-only"), function(x){ x.remove(); });
+    var place = a.closest("header") ? "header" : a.closest("footer") ? "footer" :
+      a.closest("[data-drawer], .drawer, nav") ? "menu" : ((a.closest("section[id], [id]") || {}).id || "body");
+    gtag("event", name, {
+      link_text: (c.textContent || "").replace(/\s+/g, " ").trim().slice(0, 100),
+      link_url: href.slice(0, 200),
+      button_place: place
+    });
+  }, true);
+})();
+</script>
+</head>
+<body class=""><a class="skip" href="#main">本文へ進む</a>
+<header class="top"><div class="wrap top-in"><a class="brand" href="index.html"><svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><path class="a" d="M3.5 3.5h33v33h-33z"/><path class="a" d="M8 31.5h24"/><path class="b" d="M15 9.5 28 17.5 15 25.5z"/></svg><span class="b-name">発信事例図鑑<small>小さな会社のYouTube活用事例集</small></span></a>
+<nav class="gnav" aria-label="メニュー"><a href="cases.html">事例をさがす</a><a href="index.html#industry">業種から</a><a href="index.html#purpose">悩みから</a><a href="match.html">かんたん診断</a></nav>
+<details class="menu"><summary aria-label="メニュー"><span></span><span></span></summary><nav aria-label="メニュー（スマホ）"><a href="cases.html">事例をさがす</a><a href="index.html#industry">業種から</a><a href="index.html#purpose">悩みから</a><a href="match.html">かんたん診断</a><a href="stumbles.html">つまずいた話</a><a href="undiscovered.html">未発見の業種</a><a href="policy.html">根拠の見方</a><a href="about.html">運営と掲載について</a></nav></details></div></header>
+<main id="main"><div class="wrap doc"><nav class="crumbs" aria-label="現在の場所"><ol><li><a href="index.html">トップ</a></li><li aria-current="page">運営と掲載について</li></ol></nav><h1>運営と掲載について</h1><p class="shelf-lead">発信事例図鑑は、小さな会社の発信を支えるRunMateが運営しています。</p>
+<section><h2>この図鑑を作った理由</h2><p>知られていない会社の良さが、必要としている人へ届いてほしい。そのために役立つのは、派手な成功談よりも、近い規模の会社が何をして、何につまずいたかだと考えました。</p></section>
+<section id="post"><h2>あなたの会社の事例を教えてください</h2><p>YouTubeやSNSの発信が、問い合わせ・来店・採用・仕事の時短につながった会社やお店の話を探しています。登録者の数は問いません。うまくいかなかった話も歓迎です。</p><p><a class="btn" href="https://runmate.jp/contact.html" target="_blank" rel="noopener">事例を知らせる<svg class="arw" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg></a></p></section>
+<section id="fix"><h2>内容の訂正・掲載の取りやめ</h2><p>紹介した会社の方からの訂正や、掲載を取りやめたいというご希望をお受けします。ページの名前と、直してほしい所をお知らせください。</p><p><a class="btn btn-line" href="https://runmate.jp/contact.html" target="_blank" rel="noopener">訂正を知らせる<svg class="arw" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg></a></p></section>
+<section><h2>運営者</h2><dl class="data"><div><dt>名前</dt><dd><a href="https://runmate.jp/" target="_blank" rel="noopener">RunMate</a></dd></div><div><dt>事業の内容</dt><dd>小さな会社の、動画と記事の発信の支援</dd></div><div><dt>掲載先との関係</dt><dd>掲載している会社やお店は、RunMateの支援先ではありません。支援先を載せる時は、記事の中にそう書きます。</dd></div></dl></section></div></main>
+<footer class="foot"><div class="wrap foot-in"><div><a class="brand" href="index.html"><svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><path class="a" d="M3.5 3.5h33v33h-33z"/><path class="a" d="M8 31.5h24"/><path class="b" d="M15 9.5 28 17.5 15 25.5z"/></svg><span class="b-name">発信事例図鑑<small>小さな会社のYouTube活用事例集</small></span></a><p>小さな会社の発信を、仕事につながったかで読む事例集です。公開されている情報をもとに、編集部がまとめています。</p></div>
+<nav aria-label="フッター"><a href="match.html">かんたん診断</a><a href="cases.html">事例をさがす</a><a href="stumbles.html">つまずいた話</a><a href="undiscovered.html">未発見の業種</a><a href="policy.html">根拠の見方・編集方針</a><a href="about.html">運営と掲載について</a><a href="https://runmate.jp/" target="_blank" rel="noopener">運営：RunMate</a></nav></div>
+<p class="wrap legal">掲載している会社やお店は、RunMateの支援先ではありません。掲載は提携や推薦を示すものではなく、同じ結果をお約束するものでもありません。</p></footer>
+</body></html>

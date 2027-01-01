@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>「来店・予約」につながったYouTube活用事例｜発信事例図鑑</title><meta name="description" content="「お店に来てほしい、予約を増やしたい」という会社に読んでほしい事例です。"><link rel="canonical" href="https://runmate.jp/zukan/purpose/visit.html"><meta property="og:url" content="https://runmate.jp/zukan/purpose/visit.html">
+<meta name="theme-color" content="#112842"><meta property="og:type" content="website"><meta property="og:site_name" content="発信事例図鑑">
+<meta property="og:title" content="「来店・予約」につながったYouTube活用事例｜発信事例図鑑"><meta property="og:description" content="「お店に来てほしい、予約を増やしたい」という会社に読んでほしい事例です。">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&amp;family=Shippori+Mincho:wght@500;600;700&amp;display=swap">
+<link rel="stylesheet" href="../assets/style.css"><!-- Google tag (GA4) RunMate -->
+<script>
+(function(){
+  var ID = "G-WE4RM1PKCX", PLACEHOLDER = "G-XXXXXXXXXX";
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = function(){ dataLayer.push(arguments); };
+  if (!/^G-[A-Z0-9]+$/.test(ID) || ID === PLACEHOLDER) return; // 番号が届くまでは送らない
+  var s = document.createElement("script");
+  s.async = true; s.src = "https://www.googletagmanager.com/gtag/js?id=" + ID;
+  document.head.appendChild(s);
+  gtag("js", new Date());
+  gtag("config", ID);
+  // ボタンが押された時の記録（LINE・メール・無料相談のページ）
+  document.addEventListener("click", function(e){
+    var a = e.target.closest && e.target.closest("a[href]");
+    if (!a) return;
+    var href = a.getAttribute("href") || "", name = null;
+    if (/^https?:\/\/(line\.me|lin\.ee)\//.test(href)) name = "line_click";
+    else if (/^mailto:/.test(href)) name = "mail_click";
+    else if (/(^|\/)contact\.html(#|$)/.test(href)) name = "consult_page_click";
+    if (!name) return;
+    var c = a.cloneNode(true);
+    Array.prototype.forEach.call(c.querySelectorAll(".sr-only"), function(x){ x.remove(); });
+    var place = a.closest("header") ? "header" : a.closest("footer") ? "footer" :
+      a.closest("[data-drawer], .drawer, nav") ? "menu" : ((a.closest("section[id], [id]") || {}).id || "body");
+    gtag("event", name, {
+      link_text: (c.textContent || "").replace(/\s+/g, " ").trim().slice(0, 100),
+      link_url: href.slice(0, 200),
+      button_place: place
+    });
+  }, true);
+})();
+</script>
+</head>
+<body class=""><a class="skip" href="#main">本文へ進む</a>
+<header class="top"><div class="wrap top-in"><a class="brand" href="../index.html"><svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><path class="a" d="M3.5 3.5h33v33h-33z"/><path class="a" d="M8 31.5h24"/><path class="b" d="M15 9.5 28 17.5 15 25.5z"/></svg><span class="b-name">発信事例図鑑<small>小さな会社のYouTube活用事例集</small></span></a>
+<nav class="gnav" aria-label="メニュー"><a href="../cases.html">事例をさがす</a><a href="../index.html#industry">業種から</a><a href="../index.html#purpose">悩みから</a><a href="../match.html">かんたん診断</a></nav>
+<details class="menu"><summary aria-label="メニュー"><span></span><span></span></summary><nav aria-label="メニュー（スマホ）"><a href="../cases.html">事例をさがす</a><a href="../index.html#industry">業種から</a><a href="../index.html#purpose">悩みから</a><a href="../match.html">かんたん診断</a><a href="../stumbles.html">つまずいた話</a><a href="../undiscovered.html">未発見の業種</a><a href="../policy.html">根拠の見方</a><a href="../about.html">運営と掲載について</a></nav></details></div></header>
+<main id="main"><div class="wrap shelf"><nav class="crumbs" aria-label="現在の場所"><ol><li><a href="../index.html">トップ</a></li><li aria-current="page">来店・予約</li></ol></nav><h1>「来店・予約」につながったYouTube活用事例</h1><p class="shelf-lead">「お店に来てほしい、予約を増やしたい」という会社に読んでほしい事例です。</p>
+<section class="points"><h2>先に、要点だけ</h2><ul><li><a href="../cases/endou-biyou.html"><img src="../assets/photo/endou-biyou-s.webp" width="480" height="320" alt="" loading=lazy decoding="async"><span><strong>「見たあとに、お店へ行く理由が残るか」で動画を選ぶ。</strong><small>夫婦で営む美容室</small></span></a></li><li><a href="../cases/shiyomifu.html"><img src="../assets/photo/shiyomifu-s.webp" width="480" height="320" alt="" loading=lazy decoding="async"><span><strong>話すのが苦手でも、手元の仕事と困りごとが伝われば人は来る。</strong><small>靴の修理店</small></span></a></li><li><a href="../cases/yamaguchi-riyoten.html"><img src="../assets/photo/yamaguchi-riyoten-s.webp" width="480" height="320" alt="" loading=lazy decoding="async"><span><strong>言葉で説明しにくい良さは、手元と音で見せる。</strong><small>100年続く床屋</small></span></a></li></ul></section>
+<section class="shelf-list"><div class="bar"><p>15件の事例</p><a class="tlink" href="../cases.html?purpose=visit">さらに条件でしぼる<svg class="arw" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg></a></div><div class="cards"><article class="card" data-slug="endou-biyou" style="--c:#c23672"><a href="../cases/endou-biyou.html">
+<div class="card-plate"><img src="../assets/photo/endou-biyou-s.webp" width="480" height="320" alt="" loading=lazy decoding="async"><span class="tag tag-st">つまずきあり</span></div>
+<div class="card-body"><p class="card-no"><b>No.002</b><span>美容・健康</span></p><p class="card-who">夫婦で営む美容室</p>
+<h3>「動画を見て来ました」が増えた</h3>
+<dl class="lb"><div><dt>場所</dt><dd>埼玉県さいたま市</dd></div><div><dt>目的</dt><dd>来店・予約</dd></div><div><dt>動画の中身</dt><dd>切る前と切ったあと、相談から仕上げまで</dd></div></dl>
+<p class="card-meta"><span>登録者 6.6万人</span><span class="ev ev-press">根拠：取材</span></p></div></a></article><article class="card" data-slug="shiyomifu" style="--c:#7a52b3"><a href="../cases/shiyomifu.html">
+<div class="card-plate"><img src="../assets/photo/shiyomifu-s.webp" width="480" height="320" alt="" loading=lazy decoding="async"></div>
+<div class="card-body"><p class="card-no"><b>No.005</b><span>ものづくり・お店</span></p><p class="card-who">靴の修理店</p>
+<h3>郵送の依頼が続き、店には地方からも来店</h3>
+<dl class="lb"><div><dt>場所</dt><dd>東京都杉並区</dd></div><div><dt>目的</dt><dd>来店・予約</dd></div><div><dt>動画の中身</dt><dd>ふつうの靴を直す手元を、読み上げの声で</dd></div></dl>
+<p class="card-meta"><span>登録者 8.95万人</span><span class="ev ev-press">根拠：取材</span></p></div></a></article><article class="card" data-slug="yamaguchi-riyoten" style="--c:#c23672"><a href="../cases/yamaguchi-riyoten.html">
+<div class="card-plate"><img src="../assets/photo/yamaguchi-riyoten-s.webp" width="480" height="320" alt="" loading=lazy decoding="async"></div>
+<div class="card-body"><p class="card-no"><b>No.016</b><span>美容・健康</span></p><p class="card-who">100年続く床屋</p>
+<h3>海外からもお客さんが来店</h3>
+<dl class="lb"><div><dt>場所</dt><dd>神奈川県葉山町</dd></div><div><dt>目的</dt><dd>来店・予約</dd></div><div><dt>動画の中身</dt><dd>手元と音が主役の動画</dd></div></dl>
+<p class="card-meta"><span>登録者 17.8万人</span><span class="ev ev-press">根拠：取材</span></p></div></a></article><article class="card" data-slug="is-country" style="--c:#cf3f26"><a href="../cases/is-country.html">
+<div class="card-plate"><img src="../assets/photo/is-country-s.webp" width="480" height="320" alt="" loading=lazy decoding="async"><span class="tag tag-st">つまずきあり</span></div>
+<div class="card-body"><p class="card-no"><b>No.019</b><span>車・運送</span></p><p class="card-who">中古車店</p>
+<h3>初めて会うお客さんとも話が早い</h3>
+<dl class="lb"><div><dt>場所</dt><dd>東京都</dd></div><div><dt>目的</dt><dd>来店・予約</dd></div><div><dt>動画の中身</dt><dd>車の良い所と、気になる所</dd></div></dl>
+<p class="card-meta"><span>登録者 2.74万人</span><span class="ev ev-self">根拠：本人</span></p></div></a></article><article class="card" data-slug="yakiniku-aoi" style="--c:#b86200"><a href="../cases/yakiniku-aoi.html">
+<div class="card-plate"><img src="../assets/photo/yakiniku-aoi-s.webp" width="480" height="320" alt="" loading=lazy decoding="async"><span class="tag tag-st">つまずきあり</span></div>
+<div class="card-body"><p class="card-no"><b>No.021</b><span>食・農業・宿</span></p><p class="card-who">夫婦の焼肉店</p>
+<h3>動画を見た人が、県外からも来店</h3>
+<dl class="lb"><div><dt>場所</dt><dd>長崎県長与町</dd></div><div><dt>目的</dt><dd>来店・予約</dd></div><div><dt>動画の中身</dt><dd>店の裏側、業界の決まり、肉のニュース</dd></div></dl>
+<p class="card-meta"><span>登録者 12.2万人</span><span class="ev ev-press">根拠：取材</span></p></div></a></article><article class="card" data-slug="asaba-seikotsuin" style="--c:#c23672"><a href="../cases/asaba-seikotsuin.html">
+<div class="card-plate"><img src="../assets/photo/asaba-seikotsuin-s.webp" width="480" height="320" alt="" loading=lazy decoding="async"></div>
+<div class="card-body"><p class="card-no"><b>No.027</b><span>美容・健康</span></p><p class="card-who">整骨院</p>
+<h3>遠くから来る患者さんが増えた</h3>
+<dl class="lb"><div><dt>場所</dt><dd>東京都</dd></div><div><dt>目的</dt><dd>来店・予約</dd></div><div><dt>動画の中身</dt><dd>バスケットボールや靴の話を、月1〜2本</dd></div></dl>
+<p class="card-meta"><span>登録者 2,230人</span><span class="ev ev-self">根拠：本人</span></p></div></a></article><article class="card" data-slug="yurindo" style="--c:#7a52b3"><a href="../cases/yurindo.html">
+<div class="card-plate"><img src="../assets/photo/yurindo-s.webp" width="480" height="320" alt="" loading=lazy decoding="async"><span class="tag tag-st">つまずきあり</span></div>
+<div class="card-body"><p class="card-no"><b>No.030</b><span>ものづくり・お店</span></p><p class="card-who">書店</p>
+<h3>書店員に会いに来る人もいる</h3>
+<dl class="lb"><div><dt>場所</dt><dd>神奈川県</dd></div><div><dt>目的</dt><dd>来店・予約</dd></div><div><dt>動画の中身</dt><dd>社員が、好きな物を熱く語る</dd></div></dl>
+<p class="card-meta"><span>登録者 65.1万人</span><span class="ev ev-press">根拠：取材</span></p></div></a></article><article class="card" data-slug="kitchen-dive" style="--c:#b86200"><a href="../cases/kitchen-dive.html">
+<div class="card-plate"><img src="../assets/photo/kitchen-dive-s.webp" width="480" height="320" alt="" loading=lazy decoding="async"></div>
+<div class="card-body"><p class="card-no"><b>No.032</b><span>食・農業・宿</span></p><p class="card-who">お弁当屋</p>
+<h3>来る前に残りが分かる。万引きも減った</h3>
+<dl class="lb"><div><dt>場所</dt><dd>東京都江東区</dd></div><div><dt>目的</dt><dd>来店・予約</dd></div><div><dt>動画の中身</dt><dd>残りが分かる、売り場の生配信</dd></div></dl>
+<p class="card-meta"><span>登録者 7.56万人</span><span class="ev ev-press">根拠：取材</span></p></div></a></article><article class="card" data-slug="hiranoya-ryokan" style="--c:#b86200"><a href="../cases/hiranoya-ryokan.html">
+<div class="card-plate"><img src="../assets/photo/hiranoya-ryokan-s.webp" width="480" height="320" alt="" loading=lazy decoding="async"></div>
+<div class="card-body"><p class="card-no"><b>No.035</b><span>食・農業・宿</span></p><p class="card-who">温泉宿</p>
+<h3>動画を見た人から電話が続いた</h3>
+<dl class="lb"><div><dt>場所</dt><dd>福島県福島市</dd></div><div><dt>目的</dt><dd>来店・予約</dd></div><div><dt>動画の中身</dt><dd>お客さんが撮った、部屋と食事</dd></div></dl>
+<p class="card-meta"><span>登録者 不明</span><span class="ev ev-press">根拠：取材</span></p></div></a></article><article class="card" data-slug="bama" style="--c:#b86200"><a href="../cases/bama.html">
+<div class="card-plate"><img src="../assets/photo/bama-s.webp" width="480" height="320" alt="" loading=lazy decoding="async"><span class="tag tag-st">つまずきあり</span></div>
+<div class="card-body"><p class="card-no"><b>No.037</b><span>食・農業・宿</span></p><p class="card-who">居酒屋</p>
+<h3>「あのマスターさんだ」と来る人も</h3>
+<dl class="lb"><div><dt>場所</dt><dd>新潟県長岡市</dd></div><div><dt>目的</dt><dd>来店・予約</dd></div><div><dt>動画の中身</dt><dd>店の空気と、道具の使い方</dd></div></dl>
+<p class="card-meta"><span>登録者 6,700人</span><span class="ev ev-press">根拠：取材</span></p></div></a></article><article class="card" data-slug="recycle-souko" style="--c:#7a52b3"><a href="../cases/recycle-souko.html">
+<div class="card-plate"><img src="../assets/photo/recycle-souko-s.webp" width="480" height="320" alt="" loading=lazy decoding="async"></div>
+<div class="card-body"><p class="card-no"><b>No.042</b><span>ものづくり・お店</span></p><p class="card-who">裏通りのリサイクルショップ</p>
+<h3>来店客の3割ほどがYouTubeから</h3>
+<dl class="lb"><div><dt>場所</dt><dd>宮崎県宮崎市</dd></div><div><dt>目的</dt><dd>来店・予約</dd></div><div><dt>動画の中身</dt><dd>今日入った品物を20分で見せる</dd></div></dl>
+<p class="card-meta"><span>登録者 665人</span><span class="ev ev-press">根拠：取材</span></p></div></a></article><article class="card" data-slug="kyushu-sharyo" style="--c:#7a52b3"><a href="../cases/kyushu-sharyo.html">
+<div class="card-plate"><img src="../assets/photo/kyushu-sharyo-s.webp" width="480" height="320" alt="" loading=lazy decoding="async"></div>
+<div class="card-body"><p class="card-no"><b>No.043</b><span>ものづくり・お店</span></p><p class="card-who">町の自転車店</p>
+<h3>動画を見た来店が3割以上に</h3>
+<dl class="lb"><div><dt>場所</dt><dd>福岡県大牟田市</dd></div><div><dt>目的</dt><dd>来店・予約</dd></div><div><dt>動画の中身</dt><dd>特徴を2〜4分で説明</dd></div></dl>
+<p class="card-meta"><span>登録者 1.69万人</span><span class="ev ev-self">根拠：本人</span></p></div></a></article><article class="card" data-slug="hirashima" style="--c:#7a52b3"><a href="../cases/hirashima.html">
+<div class="card-plate"><img src="../assets/photo/hirashima-s.webp" width="480" height="320" alt="" loading=lazy decoding="async"></div>
+<div class="card-body"><p class="card-no"><b>No.044</b><span>ものづくり・お店</span></p><p class="card-who">柳川の家具メーカー</p>
+<h3>20組以上が「見て来た」と来店</h3>
+<dl class="lb"><div><dt>場所</dt><dd>福岡県柳川市</dd></div><div><dt>目的</dt><dd>来店・予約</dd></div><div><dt>動画の中身</dt><dd>作り手が、家具の考え方を話す</dd></div></dl>
+<p class="card-meta"><span>登録者 1,930人</span><span class="ev ev-support">根拠：支援</span></p></div></a></article><article class="card" data-slug="matsuri-sumitaya" style="--c:#7a52b3"><a href="../cases/matsuri-sumitaya.html">
+<div class="card-plate"><img src="../assets/photo/matsuri-sumitaya-s.webp" width="480" height="320" alt="" loading=lazy decoding="async"></div>
+<div class="card-body"><p class="card-no"><b>No.015</b><span>ものづくり・お店</span></p><p class="card-who">お祭り用品のお店</p>
+<h3>説明の手間が減り、団体が来店</h3>
+<dl class="lb"><div><dt>場所</dt><dd>静岡県浜松市</dd></div><div><dt>目的</dt><dd>業務の時短</dd></div><div><dt>動画の中身</dt><dd>音・着方・選び方・洗い方を1つずつ</dd></div></dl>
+<p class="card-meta"><span>登録者 2.07万人</span><span class="ev ev-press">根拠：取材</span></p></div></a></article><article class="card" data-slug="honda-nozaki" style="--c:#cf3f26"><a href="../cases/honda-nozaki.html">
+<div class="card-plate"><img src="../assets/photo/honda-nozaki-s.webp" width="480" height="320" alt="" loading=lazy decoding="async"></div>
+<div class="card-body"><p class="card-no"><b>No.041</b><span>車・運送</span></p><p class="card-who">車の販売店</p>
+<h3>毎日、問い合わせが来るように</h3>
+<dl class="lb"><div><dt>場所</dt><dd>栃木県大田原市</dd></div><div><dt>目的</dt><dd>問い合わせ・受注</dd></div><div><dt>動画の中身</dt><dd>元エンジン設計の店長の話</dd></div></dl>
+<p class="card-meta"><span>登録者 8.24万人</span><span class="ev ev-press">根拠：取材</span></p></div></a></article></div></section>
+<nav class="others" aria-label="ほかの棚"><h2>ほかの切り口でさがす</h2><p><a href="../purpose/inquiry.html">問い合わせ・受注</a><a href="../purpose/recruit.html">採用</a><a href="../purpose/save-time.html">業務の時短</a><a href="../purpose/referral.html">紹介・指名</a><a href="../purpose/new-work.html">新しい仕事・つながり</a><a href="../industry/housing.html">住まい・建設</a><a href="../industry/car.html">車・運送</a><a href="../industry/food.html">食・農業・宿</a><a href="../industry/shop.html">ものづくり・お店</a><a href="../industry/pro.html">士業・教育</a><a href="../industry/beauty.html">美容・健康</a><a href="../industry/care.html">介護・暮らし</a><a href="../industry/it.html">IT・法人向け</a></p></nav><aside class="cta"><p class="cta-label">運営元 RunMate からのお知らせ</p><div class="cta-in"><div>
+<h2>うちの会社なら、何を話せばいい？</h2><p>動画で話すネタを、業種ごとに3か月分まとめた「発信ネタ帳」をお渡ししています。公式LINEで、約30秒の質問に答えると届きます。</p></div>
+<div class="cta-act"><a class="btn" href="https://runmate.jp/line/?from=zukan" target="_blank" rel="noopener">発信ネタ帳を受け取る<svg class="arw" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg><span class="sr">（LINEが開きます）</span></a>
+<a class="tlink" href="https://runmate.jp/service.html" target="_blank" rel="noopener">YouTube運用支援について見る<svg class="arw" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg></a></div></div></aside></div></main>
+<footer class="foot"><div class="wrap foot-in"><div><a class="brand" href="../index.html"><svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><path class="a" d="M3.5 3.5h33v33h-33z"/><path class="a" d="M8 31.5h24"/><path class="b" d="M15 9.5 28 17.5 15 25.5z"/></svg><span class="b-name">発信事例図鑑<small>小さな会社のYouTube活用事例集</small></span></a><p>小さな会社の発信を、仕事につながったかで読む事例集です。公開されている情報をもとに、編集部がまとめています。</p></div>
+<nav aria-label="フッター"><a href="../match.html">かんたん診断</a><a href="../cases.html">事例をさがす</a><a href="../stumbles.html">つまずいた話</a><a href="../undiscovered.html">未発見の業種</a><a href="../policy.html">根拠の見方・編集方針</a><a href="../about.html">運営と掲載について</a><a href="https://runmate.jp/" target="_blank" rel="noopener">運営：RunMate</a></nav></div>
+<p class="wrap legal">掲載している会社やお店は、RunMateの支援先ではありません。掲載は提携や推薦を示すものではなく、同じ結果をお約束するものでもありません。</p></footer>
+</body></html>

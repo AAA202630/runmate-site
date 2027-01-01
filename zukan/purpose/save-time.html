@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>「業務の時短」につながったYouTube活用事例｜発信事例図鑑</title><meta name="description" content="「同じ説明を何度もくり返している」という会社に読んでほしい事例です。"><link rel="canonical" href="https://runmate.jp/zukan/purpose/save-time.html"><meta property="og:url" content="https://runmate.jp/zukan/purpose/save-time.html">
+<meta name="theme-color" content="#112842"><meta property="og:type" content="website"><meta property="og:site_name" content="発信事例図鑑">
+<meta property="og:title" content="「業務の時短」につながったYouTube活用事例｜発信事例図鑑"><meta property="og:description" content="「同じ説明を何度もくり返している」という会社に読んでほしい事例です。">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&amp;family=Shippori+Mincho:wght@500;600;700&amp;display=swap">
+<link rel="stylesheet" href="../assets/style.css"><!-- Google tag (GA4) RunMate -->
+<script>
+(function(){
+  var ID = "G-WE4RM1PKCX", PLACEHOLDER = "G-XXXXXXXXXX";
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = function(){ dataLayer.push(arguments); };
+  if (!/^G-[A-Z0-9]+$/.test(ID) || ID === PLACEHOLDER) return; // 番号が届くまでは送らない
+  var s = document.createElement("script");
+  s.async = true; s.src = "https://www.googletagmanager.com/gtag/js?id=" + ID;
+  document.head.appendChild(s);
+  gtag("js", new Date());
+  gtag("config", ID);
+  // ボタンが押された時の記録（LINE・メール・無料相談のページ）
+  document.addEventListener("click", function(e){
+    var a = e.target.closest && e.target.closest("a[href]");
+    if (!a) return;
+    var href = a.getAttribute("href") || "", name = null;
+    if (/^https?:\/\/(line\.me|lin\.ee)\//.test(href)) name = "line_click";
+    else if (/^mailto:/.test(href)) name = "mail_click";
+    else if (/(^|\/)contact\.html(#|$)/.test(href)) name = "consult_page_click";
+    if (!name) return;
+    var c = a.cloneNode(true);
+    Array.prototype.forEach.call(c.querySelectorAll(".sr-only"), function(x){ x.remove(); });
+    var place = a.closest("header") ? "header" : a.closest("footer") ? "footer" :
+      a.closest("[data-drawer], .drawer, nav") ? "menu" : ((a.closest("section[id], [id]") || {}).id || "body");
+    gtag("event", name, {
+      link_text: (c.textContent || "").replace(/\s+/g, " ").trim().slice(0, 100),
+      link_url: href.slice(0, 200),
+      button_place: place
+    });
+  }, true);
+})();
+</script>
+</head>
+<body class=""><a class="skip" href="#main">本文へ進む</a>
+<header class="top"><div class="wrap top-in"><a class="brand" href="../index.html"><svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><path class="a" d="M3.5 3.5h33v33h-33z"/><path class="a" d="M8 31.5h24"/><path class="b" d="M15 9.5 28 17.5 15 25.5z"/></svg><span class="b-name">発信事例図鑑<small>小さな会社のYouTube活用事例集</small></span></a>
+<nav class="gnav" aria-label="メニュー"><a href="../cases.html">事例をさがす</a><a href="../index.html#industry">業種から</a><a href="../index.html#purpose">悩みから</a><a href="../match.html">かんたん診断</a></nav>
+<details class="menu"><summary aria-label="メニュー"><span></span><span></span></summary><nav aria-label="メニュー（スマホ）"><a href="../cases.html">事例をさがす</a><a href="../index.html#industry">業種から</a><a href="../index.html#purpose">悩みから</a><a href="../match.html">かんたん診断</a><a href="../stumbles.html">つまずいた話</a><a href="../undiscovered.html">未発見の業種</a><a href="../policy.html">根拠の見方</a><a href="../about.html">運営と掲載について</a></nav></details></div></header>
+<main id="main"><div class="wrap shelf"><nav class="crumbs" aria-label="現在の場所"><ol><li><a href="../index.html">トップ</a></li><li aria-current="page">業務の時短</li></ol></nav><h1>「業務の時短」につながったYouTube活用事例</h1><p class="shelf-lead">「同じ説明を何度もくり返している」という会社に読んでほしい事例です。</p>
+<section class="points"><h2>先に、要点だけ</h2><ul><li><a href="../cases/oncode.html"><img src="../assets/photo/oncode-s.webp" width="480" height="320" alt="" loading=lazy decoding="async"><span><strong>動画は、お客さんを増やすだけでなく、同じ説明をくり返す時間も減らせる。</strong><small>窓ガラスの会社</small></span></a></li><li><a href="../cases/keiji-reform-hiro.html"><img src="../assets/photo/keiji-reform-hiro-s.webp" width="480" height="320" alt="" loading=lazy decoding="async"><span><strong>YouTubeには、たくさんの人に見せない使い方もある。</strong><small>リフォーム会社</small></span></a></li><li><a href="../cases/matsuri-sumitaya.html"><img src="../assets/photo/matsuri-sumitaya-s.webp" width="480" height="320" alt="" loading=lazy decoding="async"><span><strong>電話で説明しにくい質問ほど、動画にする価値がある。</strong><small>お祭り用品のお店</small></span></a></li></ul></section>
+<section class="shelf-list"><div class="bar"><p>4件の事例</p><a class="tlink" href="../cases.html?purpose=save-time">さらに条件でしぼる<svg class="arw" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg></a></div><div class="cards"><article class="card" data-slug="oncode" style="--c:#2b8059"><a href="../cases/oncode.html">
+<div class="card-plate"><img src="../assets/photo/oncode-s.webp" width="480" height="320" alt="" loading=lazy decoding="async"><span class="tag tag-st">つまずきあり</span></div>
+<div class="card-body"><p class="card-no"><b>No.004</b><span>住まい・建設</span></p><p class="card-who">窓ガラスの会社</p>
+<h3>訪問の時間が半分になった</h3>
+<dl class="lb"><div><dt>場所</dt><dd>大阪府八尾市</dd></div><div><dt>目的</dt><dd>業務の時短</dd></div><div><dt>動画の中身</dt><dd>補助金と見積もりの説明を動画で</dd></div></dl>
+<p class="card-meta"><span>登録者 5,230人</span><span class="ev ev-press">根拠：取材</span></p></div></a></article><article class="card" data-slug="keiji-reform-hiro" style="--c:#2b8059"><a href="../cases/keiji-reform-hiro.html">
+<div class="card-plate"><img src="../assets/photo/keiji-reform-hiro-s.webp" width="480" height="320" alt="" loading=lazy decoding="async"></div>
+<div class="card-body"><p class="card-no"><b>No.011</b><span>住まい・建設</span></p><p class="card-who">リフォーム会社</p>
+<h3>家族で同じ話を聞いてから決められる</h3>
+<dl class="lb"><div><dt>場所</dt><dd>京都府京都市</dd></div><div><dt>目的</dt><dd>業務の時短</dd></div><div><dt>動画の中身</dt><dd>オンライン打ち合わせの録画を限定公開で</dd></div></dl>
+<p class="card-meta"><span>登録者 219人</span><span class="ev ev-press">根拠：取材</span></p></div></a></article><article class="card" data-slug="matsuri-sumitaya" style="--c:#7a52b3"><a href="../cases/matsuri-sumitaya.html">
+<div class="card-plate"><img src="../assets/photo/matsuri-sumitaya-s.webp" width="480" height="320" alt="" loading=lazy decoding="async"></div>
+<div class="card-body"><p class="card-no"><b>No.015</b><span>ものづくり・お店</span></p><p class="card-who">お祭り用品のお店</p>
+<h3>説明の手間が減り、団体が来店</h3>
+<dl class="lb"><div><dt>場所</dt><dd>静岡県浜松市</dd></div><div><dt>目的</dt><dd>業務の時短</dd></div><div><dt>動画の中身</dt><dd>音・着方・選び方・洗い方を1つずつ</dd></div></dl>
+<p class="card-meta"><span>登録者 2.07万人</span><span class="ev ev-press">根拠：取材</span></p></div></a></article><article class="card" data-slug="miyata-dental" style="--c:#c23672"><a href="../cases/miyata-dental.html">
+<div class="card-plate"><img src="../assets/photo/miyata-dental-s.webp" width="480" height="320" alt="" loading=lazy decoding="async"></div>
+<div class="card-body"><p class="card-no"><b>No.056</b><span>美容・健康</span></p><p class="card-who">港区の歯科医院</p>
+<h3>スタッフの気持ちがそろってきた</h3>
+<dl class="lb"><div><dt>場所</dt><dd>東京都港区</dd></div><div><dt>目的</dt><dd>業務の時短</dd></div><div><dt>動画の中身</dt><dd>理事長が、考えを話す</dd></div></dl>
+<p class="card-meta"><span>登録者 340人</span><span class="ev ev-support">根拠：支援</span></p></div></a></article></div></section>
+<nav class="others" aria-label="ほかの棚"><h2>ほかの切り口でさがす</h2><p><a href="../purpose/inquiry.html">問い合わせ・受注</a><a href="../purpose/visit.html">来店・予約</a><a href="../purpose/recruit.html">採用</a><a href="../purpose/referral.html">紹介・指名</a><a href="../purpose/new-work.html">新しい仕事・つながり</a><a href="../industry/housing.html">住まい・建設</a><a href="../industry/car.html">車・運送</a><a href="../industry/food.html">食・農業・宿</a><a href="../industry/shop.html">ものづくり・お店</a><a href="../industry/pro.html">士業・教育</a><a href="../industry/beauty.html">美容・健康</a><a href="../industry/care.html">介護・暮らし</a><a href="../industry/it.html">IT・法人向け</a></p></nav><aside class="cta"><p class="cta-label">運営元 RunMate からのお知らせ</p><div class="cta-in"><div>
+<h2>うちの会社なら、何を話せばいい？</h2><p>動画で話すネタを、業種ごとに3か月分まとめた「発信ネタ帳」をお渡ししています。公式LINEで、約30秒の質問に答えると届きます。</p></div>
+<div class="cta-act"><a class="btn" href="https://runmate.jp/line/?from=zukan" target="_blank" rel="noopener">発信ネタ帳を受け取る<svg class="arw" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg><span class="sr">（LINEが開きます）</span></a>
+<a class="tlink" href="https://runmate.jp/service.html" target="_blank" rel="noopener">YouTube運用支援について見る<svg class="arw" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg></a></div></div></aside></div></main>
+<footer class="foot"><div class="wrap foot-in"><div><a class="brand" href="../index.html"><svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><path class="a" d="M3.5 3.5h33v33h-33z"/><path class="a" d="M8 31.5h24"/><path class="b" d="M15 9.5 28 17.5 15 25.5z"/></svg><span class="b-name">発信事例図鑑<small>小さな会社のYouTube活用事例集</small></span></a><p>小さな会社の発信を、仕事につながったかで読む事例集です。公開されている情報をもとに、編集部がまとめています。</p></div>
+<nav aria-label="フッター"><a href="../match.html">かんたん診断</a><a href="../cases.html">事例をさがす</a><a href="../stumbles.html">つまずいた話</a><a href="../undiscovered.html">未発見の業種</a><a href="../policy.html">根拠の見方・編集方針</a><a href="../about.html">運営と掲載について</a><a href="https://runmate.jp/" target="_blank" rel="noopener">運営：RunMate</a></nav></div>
+<p class="wrap legal">掲載している会社やお店は、RunMateの支援先ではありません。掲載は提携や推薦を示すものではなく、同じ結果をお約束するものでもありません。</p></footer>
+</body></html>
